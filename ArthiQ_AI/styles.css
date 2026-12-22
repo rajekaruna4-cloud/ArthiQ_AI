@@ -1,0 +1,407 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+/* ==========================================
+   GLOBAL THEME
+========================================== */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 10% 30%,
+            rgba(230, 176, 119, 0.20),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 90% 70%,
+            rgba(128, 15, 47, 0.08),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #FFF5E9,
+            #FCE9D7,
+            #FFF8F0
+        );
+
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+.stApp *:not([data-testid="stIconMaterial"]) {
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+[data-testid="stMain"] {
+    background: transparent;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 1250px;
+    padding-top: 1.5rem !important;
+    padding-bottom: 1rem !important;
+}
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.65rem !important;
+}
+
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #650B28 0%,
+        #800F2F 55%,
+        #4D071D 100%
+    ) !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span {
+    color: #FFF5E9;
+}
+
+/* Sidebar brand headings */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #F2C879 !important;
+    font-family: "Times New Roman", serif !important;
+    font-weight: bold !important;
+}
+
+/* Navigation buttons */
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100% !important;
+    min-height: 48px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    background: transparent !important;
+    color: #FFF5E9 !important;
+
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    border-radius: 10px !important;
+
+    padding: 10px 14px !important;
+    text-align: left !important;
+
+    font-size: 18px !important;
+    font-weight: 700 !important;
+
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+/* Navigation button text */
+section[data-testid="stSidebar"] .stButton > button p {
+    color: #FFF5E9 !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+}
+
+/* Navigation icons */
+section[data-testid="stSidebar"] .stButton > button [data-testid="stIconMaterial"] {
+    color: #F2C879 !important;
+    font-size: 23px !important;
+}
+
+/* Hover */
+section[data-testid="stSidebar"] .stButton > button:hover {
+    background: #F2C879 !important;
+    border: 1px solid #F2C879 !important;
+}
+
+/* Hover text */
+section[data-testid="stSidebar"] .stButton > button:hover p,
+section[data-testid="stSidebar"] .stButton > button:hover [data-testid="stIconMaterial"] {
+    color: #650B28 !important;
+}
+
+/* Sidebar divider */
+section[data-testid="stSidebar"] hr {
+    border-color: rgba(242, 200, 121, 0.4) !important;
+}
+
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+h1, h2, h3 {
+    color: #800F2F;
+    font-family: "Times New Roman", serif !important;
+}
+
+
+/* ==========================================
+   INPUT FIELDS
+========================================== */
+
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background: #FFFCF8 !important;
+    color: #4D071D !important;
+
+    border: 1px solid #E8C6A7 !important;
+    border-radius: 10px !important;
+
+    font-size: 16px !important;
+}
+
+[data-baseweb="select"] > div {
+    background: #FFFCF8 !important;
+    border-radius: 10px !important;
+    border-color: #E8C6A7 !important;
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.stButton button {
+    border-radius: 12px !important;
+    border: 1px solid #800F2F !important;
+
+    background: #FFF5E9 !important;
+    color: #800F2F !important;
+
+    font-weight: 600 !important;
+    transition: all 0.25s ease;
+}
+
+.stButton button:hover {
+    background: #800F2F18 !important;
+}
+
+/* Primary button */
+.stButton button[kind="primary"] {
+    background: linear-gradient(
+        90deg,
+        #800F2F,
+        #A51C45
+    ) !important;
+
+    color: white !important;
+    border: none !important;
+
+    border-radius: 12px !important;
+    font-weight: bold !important;
+    min-height: 45px !important;
+}
+
+.stButton button[kind="primary"]:hover {
+    background: #5D0924 !important;
+    color: #F2C879 !important;
+}
+
+
+/* ==========================================
+   CARDS AND CONTAINERS
+========================================== */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(255, 250, 244, 0.92);
+    border: 1px solid #E8C6A7;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(80, 30, 40, 0.09);
+    padding: 18px;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    border: 1px solid #800F2F55;
+    border-radius: 14px;
+    padding: 12px;
+}
+
+/* Forms */
+[data-testid="stForm"] {
+    border: 1px solid #800F2F55;
+    border-radius: 14px;
+    padding: 12px !important;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    border: 1px solid #800F2F55;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+
+/* ==========================================
+   AI ASSISTANT
+========================================== */
+
+[data-testid="stChatMessage"] {
+    padding: 0.7rem 1rem !important;
+    border-radius: 12px !important;
+    border: 1px solid #800F2F33 !important;
+}
+
+[data-testid="stChatMessage"] p {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+}
+
+/* Chat message animation */
+[class*="st-key-user_"],
+[class*="st-key-model_"] {
+    border: 1px solid #800F2F55;
+    border-radius: 16px;
+    padding: 12px;
+    max-width: 75%;
+    animation: in 0.3s;
+}
+
+[class*="st-key-user_"] {
+    margin-left: auto;
+    background: #800F2F12;
+}
+
+@keyframes in {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==========================================
+   ROBOT / AI IMAGE
+========================================== */
+
+.robot {
+    text-align: left;
+    margin-bottom: 2px;
+}
+
+.robot img {
+    width: 75px !important;
+    animation: fly 4s ease-in-out infinite;
+
+    filter: drop-shadow(
+        0 8px 6px #800F2F33
+    );
+}
+
+@keyframes fly {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(10px, -10px);
+    }
+
+    50% {
+        transform: translate(0, -16px);
+    }
+
+    75% {
+        transform: translate(-10px, -8px);
+    }
+}
+
+
+/* ==========================================
+   ALERTS
+========================================== */
+
+[data-testid="stAlert"] {
+    border: 1px solid #800F2F;
+    border-radius: 10px;
+}
+
+[data-testid="stAlert"] * {
+    color: #800F2F !important;
+}
+
+
+/* ==========================================
+   TABLES
+========================================== */
+
+.t {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.t td,
+.t th {
+    border: 1px solid #800F2F33;
+    padding: 8px;
+}
+
+
+/* ==========================================
+   DIVIDERS
+========================================== */
+
+hr {
+    border-color: #D9AC72 !important;
+}
+
+
+/* ==========================================
+   LOGIN PAGE
+========================================== */
+
+.stApp:not(:has([data-testid="stSidebar"]))
+[data-testid="stMainBlockContainer"] {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding-top: 20vh !important;
+}
+
+.stApp:not(:has([data-testid="stSidebar"])) h1 {
+    font-size: 3.2rem !important;
+    text-align: center;
+}
+
+.stApp:not(:has([data-testid="stSidebar"])) input {
+    font-size: 1.2rem !important;
+    padding: 0.85rem !important;
+}
+
+.stApp:not(:has([data-testid="stSidebar"])) button {
+    font-size: 1.2rem !important;
+    font-weight: 600 !important;
+    padding: 0.7rem !important;
+}
+
+
+/* ==========================================
+   POPOVER
+========================================== */
+
+[data-testid="stMainBlockContainer"]
+[data-testid="stPopover"] button {
+    min-height: 42px !important;
+    width: 100% !important;
+    border-radius: 12px !important;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    visibility: hidden;
+}

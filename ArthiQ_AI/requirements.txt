@@ -1,0 +1,7 @@
+streamlit>=1.42
+google-genai
+python-dotenv
+pandas
+altair
+gTTS
+pytest
