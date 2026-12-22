@@ -1,4 +1,4 @@
-
+﻿
 from pathlib import Path
 from html import escape
 
@@ -17,7 +17,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 st.set_page_config(
     page_title="ArthiQ AI | Personal Finance",
-    page_icon="📈",
+    page_icon="ðŸ“ˆ",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -359,3 +359,4 @@ PAGES[page][1](
     u,
     finance.frame(uid)
 )
+
