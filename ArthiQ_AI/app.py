@@ -28,6 +28,8 @@ st.set_page_config(
 # ==========================================
 
 db.init()
+if not db.run("SELECT 1 FROM users WHERE name='demo'"):
+    import seed
 
 
 # ==========================================
